@@ -1,0 +1,8 @@
+Systems and support technician: Microsoft 365, Windows Server, Active Directory, networks, backup and endpoint security. I build the tools I need along the way.
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Windows Server Baseline](https://github.com/Amnesiait/windows-server-baseline) | Checks ten security settings on a server and fixes the ones you approve | PowerShell |
+| [Podcast Studio](https://github.com/Amnesiait/podcast-studio) | Turns documents into narrated audio lessons | Python, Gemini, local GPU voice |
+
+Each project has a README in English and Spanish.

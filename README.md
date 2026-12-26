@@ -5,5 +5,6 @@ Systems and support technician: Microsoft 365, Windows Server, Active Directory,
 | [Windows Server Baseline](https://github.com/Amnesiait/windows-server-baseline) | Checks ten security settings on a server and fixes the ones you approve | PowerShell |
 | [Phishing Triage](https://github.com/Amnesiait/phishing-triage) | Reads a suspicious email offline and explains its warning signs | Python |
 | [Podcast Studio](https://github.com/Amnesiait/podcast-studio) | Turns documents into narrated audio lessons | Python, Gemini, local GPU voice |
+| [YouTube Video Pipeline](https://github.com/Amnesiait/youtube-video-pipeline) | Takes a topic to a narrated video: script, voice, footage and private upload | Python, Gemini, FFmpeg |
 
 Each project has a README in English and Spanish.
